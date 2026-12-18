@@ -79,7 +79,7 @@ patil-properties/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/patil-properties.git
+git clone https://github.com/DeveshPatill/patil-properties.git
 cd patil-properties
 ```
 
@@ -176,10 +176,11 @@ Frontend URL: `http://localhost:5173`
 
 **Devesh Patil**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/DeveshPatill
 
 ---
 
 *Patil Properties — Finding the right property, made simple.*
+
 
 
