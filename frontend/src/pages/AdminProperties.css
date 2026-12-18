@@ -1,0 +1,515 @@
+
+.admin-properties-page {
+  min-height: 100vh;
+  background: #091d16;
+  color: #f7f3e9;
+  font-family: "DM Sans", sans-serif;
+}
+
+.ap-header {
+  background: #102820;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+}
+
+.ap-header-inner {
+  max-width: 1350px;
+  min-height: 85px;
+  margin: auto;
+  padding: 15px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ap-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #c9a45c;
+}
+
+.ap-brand h1 {
+  color: #f7f3e9;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.ap-brand p {
+  margin-top: 5px;
+  color: #c9a45c;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.ap-logout,
+.ap-back,
+.ap-add-button,
+.ap-refresh,
+.ap-close,
+.ap-edit,
+.ap-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.ap-logout {
+  padding: 10px 17px;
+  border: 1px solid rgba(201, 164, 92, 0.5);
+  border-radius: 6px;
+  background: transparent;
+  color: #c9a45c;
+}
+
+.ap-logout:hover {
+  background: #c9a45c;
+  color: #102820;
+}
+
+.ap-main {
+  max-width: 1300px;
+  margin: auto;
+  padding: 35px 35px 75px;
+}
+
+.ap-back {
+  margin-bottom: 30px;
+  padding: 9px 0;
+  border: none;
+  background: transparent;
+  color: #aab9af;
+  font-size: 13px;
+}
+
+.ap-back:hover {
+  color: #c9a45c;
+}
+
+.ap-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.ap-eyebrow {
+  margin-bottom: 8px;
+  color: #c9a45c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.ap-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: 500;
+}
+
+.ap-heading p:last-child {
+  margin-top: 8px;
+  color: #aab9af;
+  font-size: 13px;
+}
+
+.ap-add-button,
+.ap-save-button {
+  padding: 12px 18px;
+  border: 1px solid #c9a45c;
+  border-radius: 6px;
+  background: #c9a45c;
+  color: #102820;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.ap-add-button:hover,
+.ap-save-button:hover {
+  background: #dfbd7c;
+}
+
+.ap-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.ap-summary > div {
+  padding: 21px;
+  background: #102820;
+  border: 1px solid rgba(201, 164, 92, 0.23);
+  border-radius: 10px;
+}
+
+.ap-summary span {
+  display: block;
+  color: #aab9af;
+  font-size: 12px;
+}
+
+.ap-summary strong {
+  display: block;
+  margin-top: 10px;
+  color: #c9a45c;
+  font-size: 27px;
+}
+
+.ap-success,
+.ap-error {
+  margin-bottom: 18px;
+  padding: 14px 17px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.ap-success {
+  border: 1px solid rgba(101, 214, 154, 0.35);
+  background: rgba(54, 180, 112, 0.1);
+  color: #65d69a;
+}
+
+.ap-error {
+  border: 1px solid rgba(255, 100, 100, 0.35);
+  background: rgba(255, 80, 80, 0.08);
+  color: #ffaaaa;
+}
+
+.ap-form-card,
+.ap-list-card {
+  margin-bottom: 25px;
+  padding: 27px;
+  background: #102820;
+  border: 1px solid rgba(201, 164, 92, 0.25);
+  border-radius: 11px;
+}
+
+.ap-form-heading,
+.ap-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.ap-form-heading h3,
+.ap-list-heading h3 {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.ap-list-heading p {
+  margin-top: 6px;
+  color: #91a397;
+  font-size: 12px;
+}
+
+.ap-close,
+.ap-refresh {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(201, 164, 92, 0.3);
+  border-radius: 7px;
+  background: transparent;
+  color: #c9a45c;
+}
+
+.ap-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 19px;
+}
+
+.ap-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #c5d0c8;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ap-form-grid input,
+.ap-form-grid select,
+.ap-form-grid textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid rgba(201, 164, 92, 0.24);
+  border-radius: 6px;
+  outline: none;
+  background: #091d16;
+  color: #f7f3e9;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.ap-form-grid input:focus,
+.ap-form-grid select:focus,
+.ap-form-grid textarea:focus {
+  border-color: #c9a45c;
+}
+
+.ap-form-grid textarea {
+  resize: vertical;
+}
+
+.ap-full-width {
+  grid-column: 1 / -1;
+}
+
+.ap-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.ap-cancel-button {
+  padding: 11px 17px;
+  border: 1px solid rgba(201, 164, 92, 0.4);
+  border-radius: 6px;
+  background: transparent;
+  color: #c9a45c;
+  cursor: pointer;
+}
+
+.ap-save-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.ap-save-button:disabled,
+.ap-refresh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ap-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ap-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 12px;
+}
+
+.ap-table th {
+  padding: 15px 13px;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.3);
+  color: #c9a45c;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ap-table td {
+  padding: 15px 13px;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.12);
+  color: #d4ddd6;
+  white-space: nowrap;
+}
+
+.ap-property-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+}
+
+.ap-property-cell img,
+.ap-image-placeholder {
+  width: 54px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.ap-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(201, 164, 92, 0.12);
+  color: #c9a45c;
+}
+
+.ap-property-cell strong {
+  display: block;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #f7f3e9;
+}
+
+.ap-property-cell span {
+  display: block;
+  margin-top: 5px;
+  color: #82968a;
+  font-size: 10px;
+}
+
+.ap-type,
+.ap-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  text-transform: capitalize;
+}
+
+.ap-type {
+  background: rgba(201, 164, 92, 0.12);
+  color: #c9a45c;
+}
+
+.ap-status-available {
+  background: rgba(54, 180, 112, 0.12);
+  color: #65d69a;
+}
+
+.ap-status-sold,
+.ap-status-rented {
+  background: rgba(220, 155, 70, 0.12);
+  color: #e5b66f;
+}
+
+.ap-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ap-edit,
+.ap-delete {
+  width: 33px;
+  height: 33px;
+  border-radius: 5px;
+  background: transparent;
+}
+
+.ap-edit {
+  border: 1px solid rgba(201, 164, 92, 0.4);
+  color: #c9a45c;
+}
+
+.ap-delete {
+  border: 1px solid rgba(255, 100, 100, 0.35);
+  color: #ff9292;
+}
+
+.ap-edit:hover {
+  background: rgba(201, 164, 92, 0.15);
+}
+
+.ap-delete:hover {
+  background: rgba(255, 100, 100, 0.12);
+}
+
+.ap-state {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #aab9af;
+  font-size: 13px;
+}
+
+.ap-spinner {
+  animation: ap-spin 1s linear infinite;
+  color: #c9a45c;
+}
+
+@keyframes ap-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 800px) {
+  .ap-main {
+    padding: 30px 22px 60px;
+  }
+
+  .ap-header-inner {
+    padding: 15px 22px;
+  }
+
+  .ap-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .ap-header-inner {
+    padding: 14px 16px;
+  }
+
+  .ap-brand h1 {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .ap-brand p {
+    font-size: 8px;
+  }
+
+  .ap-logout {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .ap-main {
+    padding: 25px 16px 45px;
+  }
+
+  .ap-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ap-add-button {
+    width: 100%;
+  }
+
+  .ap-summary {
+    gap: 10px;
+  }
+
+  .ap-summary > div {
+    padding: 16px;
+  }
+
+  .ap-form-card,
+  .ap-list-card {
+    padding: 19px 14px;
+  }
+
+  .ap-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ap-full-width {
+    grid-column: auto;
+  }
+
+  .ap-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .ap-form-actions button {
+    justify-content: center;
+    width: 100%;
+    min-height: 42px;
+  }
+}
